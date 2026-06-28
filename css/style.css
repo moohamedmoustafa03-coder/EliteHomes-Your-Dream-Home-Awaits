@@ -514,62 +514,6 @@ form div > i {
 
 }
 
-/*-----------------------*/
-
-/* kooood .our-services {
-  padding: 80px 0;
-}
-
-.services .nav-tabs{
-  margin-bottom: 32px !important;
-}
-
-.tab-content .card h3 {
-  font-weight: 700;
-  font-size: 30px;
-  margin-bottom: 24px;
-}
-
-.tab-content .card > p {
-  font-size: 18px;
-  color: rgb(74, 85, 101);
-  margin-bottom: 32px;
-}
-
-.card-content h4 {
-  margin-bottom: 8px;
-  font-weight: 600;
-  font-size: 20px;
-}
-
-.card-content p {
-  margin: 0;
-  color: oklch(0.446 0.03 256.802);
-}
-
-
-
-.card-content .icon-div {
-  background-color: #7e22fe1e;
-  color: #7f22fe;
-  padding: 10px;
-}
-
-.services-img img {
-  height: 420px;
-  object-fit: cover;
-  width: 93%;
-}
-
-.services-img .img-overlay {
-  bottom: -20px;
-  left: -5px;
-  background-color: rgb(255, 255, 255);
-  border-radius: 10px;
-  color: #7f22fe;
-  box-shadow: 0 7px 10px  rgb(220, 220, 220);;
-} */
-
 .our-services {
   padding: 80px 0;
 }
