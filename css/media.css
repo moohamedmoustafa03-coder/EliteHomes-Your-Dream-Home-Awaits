@@ -1,0 +1,270 @@
+@media (min-width: 991px) and (max-width: 1450px) {
+  .accordion-body {
+    width: 100%;
+    margin-left: 0;
+    transition: all 0.3s;
+  }
+}
+
+@media (max-width: 991px) {
+
+  .navbar .nav-link.active {
+  color: rgb(106, 0, 255) !important;
+  position: relative;
+  font-weight: 700;
+}
+
+.navbar .nav-link.active::after {
+  display: none;
+}
+
+
+  .accordion-body {
+    position: relative !important;
+    width: 100% !important;
+    overflow-x: hidden;
+    padding: 20px;
+  }
+
+  ul li:hover ::after,
+  ul li .accordion-item:hover ::after {
+    display: none;
+  }
+
+  ul li:hover,
+  ul li .accordion-item:hover {
+    background-color: rgba(127, 34, 254, 0.1) !important;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+
+  ul li .accordion-item:hover button {
+    color: rgb(127, 34, 254) !important;
+  }
+
+  .dis-flex-lg {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    padding: 0;
+    width: 100%;
+    gap: 20px;
+  }
+
+  .bg-romady {
+    background-color: rgb(249, 250, 251);
+    border-radius: 20px;
+    padding: 10px;
+    margin-block: 5px;
+  }
+
+  .dis-flex-lg > div {
+    margin: 0px !important;
+    padding: 0 !important;
+  }
+
+  .col-12 {
+    padding: 0 !important;
+  }
+
+  .container-fluid {
+    padding: 0 !important;
+  }
+
+  .list-unstyled {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+  }
+
+  .list-unstyled li {
+    width: 50%;
+    padding: 0;
+    margin: 0;
+  }
+
+  .locations {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row !important;
+    gap: 0.5% !important;
+  }
+
+  .locations > div {
+    width: 33%;
+  }
+
+  .locations span {
+    font-size: 14px !important;
+  }
+
+  .resource-media {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row !important;
+    width: 100%;
+    gap: 0;
+  }
+
+  .resource-media > div {
+    width: 45%;
+    padding: 12px !important;
+  }
+
+  .resource-media > div p {
+    margin: 0;
+  }
+
+  .resource-media > div > div > span {
+    display: none !important ;
+  }
+  /*----------------------------------*/
+
+  .hero-title {
+    width: 90% !important;
+    margin-top: 70px;
+  }
+
+  .hero {
+    padding-top: 59px;
+  }
+
+  .hero h2 {
+    font-size: 50px;
+  }
+
+  .premium-collection > div {
+    width: 80%;
+  }
+
+  .carousel-item .container {
+    width: 100% !important;
+  }
+
+  #help-center .accordion-item {
+    width: 95%;
+  }
+
+  #help-center .accordion-button {
+    font-size: 20px;
+    height: auto;
+    padding: 25px;
+  }
+
+  .premium-collection .img-card {
+    margin-bottom: 20px !important;
+  }
+
+  .premium-collection h2,
+  .our-services h2,
+  .client-stories h2,
+  .help-center h2,
+  .contact-us h2 {
+    font-size: 30px !important;
+  }
+
+  .premium-collection p br,
+  .our-services p br,
+  .client-stories p br,
+  .help-center p br,
+  .contact-us p br {
+    display: none;
+  }
+
+  .help-center {
+    padding: 20px !important;
+  }
+
+  .contact-us {
+    padding-inline: 30px;
+  }
+
+  .carousel-item {
+    padding: 30px !important;
+  }
+
+  .card-title h4 {
+    font-size: 14px !important;
+  }
+
+  .Resources-card p,
+  .green-border p {
+    font-size: 12px;
+  }
+
+  .bg-romady h3 {
+    font-size: 14px;
+  }
+
+  .Popular-Locations {
+    margin-block: 16px;
+  }
+
+  .Popular-Locations span {
+    font-size: 12px !important;
+  }
+
+  .Property-Types {
+    margin-block: 16px;
+  }
+
+  .Property-Types span{
+    font-size: 12px;
+  }
+
+  .Property-Types li:hover{
+
+    background-color: transparent !important;
+  }
+
+.Featured-Properties >.dis-flex-lg{
+  display: flex;
+  justify-content: start;
+
+  }
+
+  .Featured-Properties >div>div{
+    background-color: white;
+    padding-right: 12px !important;
+    border-radius: 10px;
+  }
+
+  /* .Featured-Properties >div>div:hover */
+
+  .Featured-Properties >div>div img{
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+  }
+
+  .Featured-Properties >div>div h4 ,
+  .Featured-Properties >div>div p {
+    font-size: 12px !important;
+  } 
+
+  .nos-circle,
+  .nos-circle-green{
+    display: none;
+  }
+
+
+}
+
+@media (max-width: 1199px) {
+  .design1,
+  .design2 {
+    display: none;
+  }
+  .contact-us::before {
+    content: "";
+    display: none;
+  }
+  .contact-us::after {
+    content: "";
+    display: none;
+  }
+
+  /* nav{
+    padding-inline: 60px !important;
+  } */
+}
