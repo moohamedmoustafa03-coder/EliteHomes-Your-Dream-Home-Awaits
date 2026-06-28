@@ -226,10 +226,10 @@ nav .nav-link::after {
   color: rgb(106, 114, 130);
 }
 
-.Resources-card ,
+.Resources-card,
 .green-border {
   border-radius: 15px !important;
-} 
+}
 
 .Resources-card p,
 .green-border p {
@@ -397,34 +397,32 @@ form div > i {
   position: relative;
 }
 
- .title span::after {
+.title span::after {
   content: "";
   position: absolute;
-  width: 50px;
+  width: 64px;
   height: 2px;
   top: 50%;
-  right: -70px;
+  right: -90px;
   background: linear-gradient(
     to right,
     rgb(112, 8, 231, 0.9),
-    rgb(112, 8, 231, 0.2)
+    rgb(112, 8, 231, 0)
   );
-  border-radius: 50px;
 }
 
 .title span::before {
   content: "";
   position: absolute;
-  width: 50px;
+  width: 64px;
   height: 2px;
   top: 50%;
-  left: -70px;
+  left: -90px;
   background: linear-gradient(
     to left,
     rgb(112, 8, 231, 0.9),
-    rgb(112, 8, 231, 0.2)
+    rgb(112, 8, 231, 0)
   );
-  border-radius: 50px;
 }
 
 .title h2 {
@@ -730,6 +728,28 @@ form div > i {
   color: rgb(74, 85, 101);
 }
 
+.client-stories .title span::after {
+  content: "";
+  position: absolute;
+  width: 70px;
+  height: 2px;
+  top: 50%;
+  right: -90px;
+  background: linear-gradient(to left, #ffbb0000, #ed6bff, #ffb900);
+  border-radius: 50px;
+}
+
+.client-stories .title span::before {
+  content: "";
+  position: absolute;
+  width: 70px;
+  height: 2px;
+  top: 50%;
+  left: -90px;
+  background: linear-gradient(to left, #ffb900, rgb(112, 8, 231, 0));
+  border-radius: 50px;
+}
+
 .carousel {
   padding-bottom: 70px;
 }
@@ -879,32 +899,21 @@ form div > i {
 
 .title .conatct-us-span::after {
   content: "";
-  position: absolute;
-  width: 50px;
-  height: 2px;
-  top: 50%;
-  right: -70%;
   background: linear-gradient(
     to right,
     rgb(112, 8, 231, 0.9),
     rgb(112, 8, 231, 0.2)
   );
-  border-radius: 50px;
 }
 
 .title .conatct-us-span::before {
   content: "";
-  position: absolute;
-  width: 50px;
-  height: 2px;
-  top: 50%;
-  left: -70%;
+
   background: linear-gradient(
     to left,
     rgb(112, 8, 231, 0.9),
     rgb(112, 8, 231, 0.2)
   );
-  border-radius: 50px;
 }
 
 .contact-us .title p {
