@@ -509,6 +509,11 @@ form div > i {
   padding: 16px 32px;
 }
 
+.premium-btn button:hover{
+    background-color: #6416d0;
+
+}
+
 /*-----------------------*/
 
 /* kooood .our-services {
